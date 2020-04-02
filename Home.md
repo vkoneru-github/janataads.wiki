@@ -11,4 +11,12 @@ JanataAds app aims to provide an easy to use digital marketplace where a less ed
 > _A classified App that is so simple even a toddler could post an ad or search for a favorite Toy. Interface is as simple as posting a message on Whatsapp or finding a video on TikTok._
 
 ## Why JantaAds?
-Your mobile is your market-yard. A simplest way to sell or buy agri products; without depending on middleman. 
+Your mobile is your market-yard. A simplest way to sell or buy agri products; without depending on middleman.
+
+## App Features
+Search for an Ad or a Company
+Like an Ad or Company to add it to favorites
+Post an Ad
+Add business to the directory
+Login
+View User Profile settings
