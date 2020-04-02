@@ -8,5 +8,5 @@ Welcome to the janataads wiki!
 JanataAds app aims to provide an easy to use digital marketplace where a less educated, non English speaker could search for a product or post an Ad as simple as sending a message on WhatsApp or submitting a video on TikTok. Both TikTok and WhatsApp have heavy penetration in the audience targeted by JanataAds.
 
 ## Problem to Solve
-> A classified App that is so simple even a toddler could post an ad for Toy or search for a favourite Toy. Interface is as simple as posting a message on Whatsapp or finding a video on TikTok.
+> _A classified App that is so simple even a toddler could post an ad for Toy or search for a favourite Toy. Interface is as simple as posting a message on Whatsapp or finding a video on TikTok._
 
