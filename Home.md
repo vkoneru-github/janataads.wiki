@@ -1,11 +1,7 @@
 Welcome to the janataads wiki!
 
 # JanataAds - Product Requirements Document
-
-![blah](https://cdn.pixabay.com/photo/2018/06/11/06/58/hope-3467922_960_720.jpg)
-
-![](https://image.shutterstock.com/image-photo/indian-farmer-family-working-onion-260nw-607692305.jpg)
-
+![blah](https://i.dailymail.co.uk/i/pix/2015/07/01/00/2A1EF42100000578-3144952-Despite_94_per_cent_of_rural_India_being_electrified_farmers_sti-a-17_1435708010346.jpg)
 ## Big Idea
 `We believe our best customers are small and medium-sized buyers and sellers in the Indian agricultural domain who are currently struggling to find best deals for their products because there is no digital marketplace for agricultural products; their destiny currently lies in the hands of middlemen who control the market price. `
 
