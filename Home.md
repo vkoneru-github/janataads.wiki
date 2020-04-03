@@ -25,7 +25,7 @@ Your mobile is your market-yard. A simplest way to sell or buy agri products to 
 1. View User Profile settings
 
 ## App Admin Features
-A web interface for business administrator to
+A web interface for business owner to
 1. Add/Modify Categories and Sub Categories
 
 ## Wireframes
