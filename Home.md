@@ -30,6 +30,6 @@ A web interface for website administrator to
 ### Homepage
 ![Homepage](https://github.com/vkoneru-github/janataads/blob/master/Homepage.jpg)
 ### Favorites
-![blah](https://github.com/vkoneru-github/janataads/blob/master/wireframe.jpg)
+![My Favorites](https://github.com/vkoneru-github/janataads/blob/master/My%20Favorites.png)
 
 
