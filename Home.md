@@ -3,7 +3,7 @@ Welcome to the janataads wiki!
 # JanataAds - Product Requirements Document
 ![blah](https://i.dailymail.co.uk/i/pix/2015/07/01/00/2A1EF42100000578-3144952-Despite_94_per_cent_of_rural_India_being_electrified_farmers_sti-a-17_1435708010346.jpg)
 ## Big Idea
-`We believe our best customers are small and medium-sized buyers and sellers in the Indian agricultural domain who are currently struggling to find best deals for their products because there is no digital marketplace for agricultural products; their destiny currently lies in the hands of middlemen who control the market price. `
+`We believe our best customers are small and medium-sized buyers and sellers in the Indian agricultural domain who are currently struggling to find best deals for their products because there is no digital marketplace for agricultural products; their destiny currently lies in the hands of middlemen who controls the market price. `
 
 JanataAds app aims to provide an easy to use digital marketplace where a less educated, non English speaker could easily sell or buy products at a better price to a larger customer base expanding the business horizon much beyond their local village market-yard.
 Using this app, user could 'search for a product' or 'post an Ad' as simple as sending a message on WhatsApp or submitting a video on TikTok. Both TikTok and WhatsApp have a heavy penetration with the audience targeted by JanataAds.
