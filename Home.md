@@ -26,7 +26,8 @@ Your mobile is your market-yard. A simplest way to sell or buy agri products; wi
 A web interface for website administrator to
 1. Add/Modify Categories and Sub Categories
 
-
+## Wireframes
+### Homepage
 ![Homepage](https://github.com/vkoneru-github/janataads/blob/master/Homepage.jpg)
 ![blah](https://github.com/vkoneru-github/janataads/blob/master/wireframe.jpg)
 
