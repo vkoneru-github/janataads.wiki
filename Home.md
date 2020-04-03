@@ -6,13 +6,14 @@ Welcome to the janataads wiki!
 `We believe our best customers are small and medium-sized buyers and sellers in the Indian agricultural domain who are currently struggling to find best deals for their products because there is no digital marketplace for agricultural products; their destiny currently lies in the hands of middlemen who controls the market price. `
 
 JanataAds app aims to provide an easy to use digital marketplace where a less educated, non English speaker could easily sell or buy products at a better price to a larger customer base expanding the business horizon much beyond their local village market-yard.
-Using this app, user could 'search for a product' or 'post an Ad' as simple as sending a message on WhatsApp or submitting a video on TikTok. Both TikTok and WhatsApp have a heavy penetration with the audience targeted by JanataAds.
+Using this app, user could 'search for a product' or 'post an Ad' as simple as sending a picture on WhatsApp or submitting a video on TikTok. Both TikTok and WhatsApp have a heavy penetration with the audience targeted by JanataAds.
 
 ## Problem to Solve
-> _A classified App that is so simple even a toddler could post an ad or search for a favorite Toy. Interface is as simple as posting a message on Whatsapp or finding a video on TikTok._
+> _A classifieds App that is so simple even a toddler could post an ad or search for a favorite Toy. Interface is as simple as posting a message on Whatsapp or finding a video on TikTok._
 
 ## Why JantaAds?
-Your mobile is your market-yard. A simplest way to sell or buy agri products; without depending on middleman.
+Your mobile is your market-yard. A simplest way to sell or buy agri products to a larger customer base; without depending on middleman.
+# > _Grow Local. Sell Global_
 
 ## App Features
 1. Post an Ad
