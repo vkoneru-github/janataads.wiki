@@ -35,3 +35,5 @@ A web interface for website administrator to
 ![My Favorites](https://github.com/vkoneru-github/janataads/blob/master/My%20Favorites.png)
 ### Companies
 ![Companies](https://github.com/vkoneru-github/janataads/blob/master/%20Companies.png)
+### Notifications
+![Notifications](https://github.com/vkoneru-github/janataads/blob/master/Notifications.png)
