@@ -31,7 +31,7 @@ A web interface for website administrator to
 ## Wireframes
 ### Homepage
 ![Homepage](https://github.com/vkoneru-github/janataads/blob/master/Homepage.jpg)
-### Favorites
+### My Favorites
 ![My Favorites](https://github.com/vkoneru-github/janataads/blob/master/My%20Favorites.png)
 
 
