@@ -14,9 +14,16 @@ JanataAds app aims to provide an easy to use digital marketplace where a less ed
 Your mobile is your market-yard. A simplest way to sell or buy agri products; without depending on middleman.
 
 ## App Features
-Search for an Ad or a Company
-Like an Ad or Company to add it to favorites
-Post an Ad
-Add business to the directory
-Login
-View User Profile settings
+1. Post an Ad
+1. Disable and Ad
+1. Search for an Ad or a Company
+1. Like an Ad or Company to add it to favorites
+1. Add business to the directory
+1. Login
+1. View User Profile settings
+
+## App Admin Features
+A web interface for website administrator to
+1. Add/Modify Categories and Sub Categories
+
+
