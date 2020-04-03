@@ -37,3 +37,5 @@ A web interface for business owner to
 ![Companies](https://github.com/vkoneru-github/janataads/blob/master/%20Companies.png)
 ### Notifications
 ![Notifications](https://github.com/vkoneru-github/janataads/blob/master/Notifications.png)
+### User Journey - Post Ad
+![User Journey - Post Ad](https://github.com/vkoneru-github/janataads/blob/master/User%20Journey%20-%20Post%20Ad.jpg)
