@@ -13,7 +13,7 @@ Using this app, user could 'search for a product' or 'post an Ad' as simple as s
 
 ## Why JantaAds?
 Your mobile is your market-yard. A simplest way to sell or buy agri products to a larger customer base; without depending on middleman.
-# > _Grow Local. Sell Global_
+#_Grow Local. Sell Global_
 
 ## App Features
 1. Post an Ad
