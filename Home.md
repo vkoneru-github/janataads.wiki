@@ -12,7 +12,7 @@ Using this app, user could 'search for a product' or 'post an Ad' as simple as s
 > _A classifieds App that is so simple even a toddler could post an ad or search for a favorite Toy. Interface is as simple as posting a message on Whatsapp or finding a video on TikTok._
 
 ## Why JantaAds?
-Your mobile is your market-yard. A simplest way to sell or buy agri products to a larger customer base; without depending on middleman.
+Your mobile is your market-yard. A simplest way to sell or buy agri products to a larger customer base, without depending on middleman.
 #_Grow Local. Sell Global_
 
 ## App Features
