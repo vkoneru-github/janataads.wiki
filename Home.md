@@ -31,11 +31,16 @@ A web interface for business owner to
 ## Wireframes
 ### Homepage
 ![Homepage](https://github.com/vkoneru-github/janataads/blob/master/Homepage.jpg)
+***
 ### My Favorites
 ![My Favorites](https://github.com/vkoneru-github/janataads/blob/master/My%20Favorites.png)
+***
 ### Companies
 ![Companies](https://github.com/vkoneru-github/janataads/blob/master/%20Companies.png)
+***
 ### Notifications
 ![Notifications](https://github.com/vkoneru-github/janataads/blob/master/Notifications.png)
-### User Journey - Post Ad
-![User Journey - Post Ad](https://github.com/vkoneru-github/janataads/blob/master/User%20Journey%20-%20Post%20Ad.jpg)
+***
+### Search
+![Search](https://github.com/vkoneru-github/janataads/blob/master/Search.png)
+***
